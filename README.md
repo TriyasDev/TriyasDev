@@ -18,8 +18,6 @@ idle, it's reinvested in the hard problems: thinking deeply, iterating
 tirelessly, and seeing the whole system in my mind before writing the
 first line of code.
 
-> Lazy about the repetitive. Relentless about the meaningful.
-
 ## Tech Stack
 
 | Area | Tools | Why I use it |
