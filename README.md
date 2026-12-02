@@ -31,9 +31,9 @@ first line of code.
 
 ## Currently
 
-- 🌱 **Learning:** how to build software that is genuinely useful, efficient, and fast.
-- 🎯 **Focusing on:** leading projects with clear goals and less wasted effort.
-- 🤖 **Exploring:** how AI can take over repetitive work so I can spend time on decisions.
+- **Learning:** how to build software that is genuinely useful, efficient, and fast.
+- **Focusing on:** leading projects with clear goals and less wasted effort.
+- **Exploring:** how AI can take over repetitive work so I can spend time on decisions.
 
 ## Best partner 
 I work alongside AI as a force multiplier, not a replacement for thinking.
