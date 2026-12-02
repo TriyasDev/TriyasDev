@@ -1,8 +1,6 @@
-# Hi, you can call me seal-phantom or iyass 👋
+# Hi, you can call me seal
 
 ![Role](https://img.shields.io/badge/Role-Project_Leader-0A66C2?style=for-the-badge)
-![Mindset](https://img.shields.io/badge/Mindset-Smart_Laziness-8957E5?style=for-the-badge)
-![Drive](https://img.shields.io/badge/Drive-Relentless-E5534B?style=for-the-badge)
 
 I'm a project leader at heart. I love helping people and teams reach their
 goals **efficiently, quickly, and with real impact**. To me, good leadership
