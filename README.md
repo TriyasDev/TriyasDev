@@ -11,6 +11,4 @@ make money for mee heheheh
 
 ## My team
 I work alongside AI, i think my work is just 20-30% and then ai execute it and make it happend, for me
-ai is best partner for working in tech
-
-![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white) ![Google Gemini](https://img.shields.io/badge/google%20gemini-%238E75B2.svg?style=for-the-badge&logo=google%20gemini&logoColor=white)
+ai is best partner for working in tech.
